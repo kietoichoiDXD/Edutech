@@ -1,0 +1,12 @@
+{
+  "name": "StudyBuddy AI",
+  "description": "An interactive, high-fidelity educational app with landing, dashboard, multi-media workspace, PDF reader, flashcards, active vocabulary notebook, smart study calendars, automated quizzes, and performance analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
